@@ -34,7 +34,7 @@
 
   <ItemGroup>
     <PackageReference Include="SharpCompress" Version="0.50.12" />
-    <PackageReference Include="xunit.v3" Version="4.0.2" />
+    <PackageReference Include="xunit.v3" Version="4.0.3" />
   </ItemGroup>
 
 </Project>
