@@ -35,7 +35,7 @@ jobs:
           cp docs/screenshot-en.png site/screenshot.png
           cp docs/screenshot-pt.png site/screenshot-pt.png
           sed -i "s|<lastmod>.*</lastmod>|<lastmod>$(date -u +%F)</lastmod>|" site/sitemap.xml
-      - uses: actions/upload-pages-artifact@v4
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: site
       - id: deploy
